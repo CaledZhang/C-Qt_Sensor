@@ -1,1 +1,1 @@
-# C-Qt_Sensor
+# C++_Qt_Sensor
